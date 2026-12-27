@@ -1,0 +1,11 @@
+numpy
+scipy
+matplotlib
+scikit-image
+PyWavelets
+torch
+requests
+jupyter
+nbformat
+nbconvert
+ipykernel
